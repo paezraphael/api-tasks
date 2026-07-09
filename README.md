@@ -76,3 +76,20 @@ Próximos passos
 - [ ] Melhorar a organização do projeto separando rotas e responsabilidades.
 - [ ] Implementar validações mais completas para os dados recebidos.
 - [ ] Adicionar tratamento de erros mais robusto.
+
+____
+
+## 🚀 Desafio de Escalabilidade e Performance
+
+Para entender a importância de um banco de dados e métodos assíncronos, siga estes passos:
+
+1. **Popule a base de dados (100.000 registros):**
+   ```bash
+   npm run seed
+   ```
+2. **Execute um Teste de Carga (Stress Test):**
+   Com a API rodando (`node index.js`), abra outro terminal e execute:
+   ```bash
+   npm run test:load
+   ```
+3. **Reflita:** Por que a API demora tanto para responder a 50 requisições simultâneas? Dica: observe o uso do `fs.writeFileSync` (método síncrono que bloqueia o Event Loop). Como um Banco de Dados ou o `fs.promises` resolveria isso?
